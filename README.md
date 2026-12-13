@@ -1,9 +1,11 @@
-# Rekomendasi Keputusan Melaut di Perairan Kendari
+# Rekomendasi Keputusan Melaut di Perairan Kendari: Klasifikasi Kondisi Laut Random Forest dan KNN serta Aturan Keselamatan Forward Chaining Certainty Factor
+
+**Buka aplikasi:** https://rekomendasimelautkendarirfknnfccf-k4dgxvrhtnzmrzncegi6xe.streamlit.app/
 
 ## Cara menjalankan (Python 3.10+), dari dalam folder ini
 1. pip install -r requirements.txt
 2. python latih_model.py
-3. streamlit run app.py
+3. python -m streamlit run app.py
 
 ## Isi folder
 - data/ : data latih dan uji
