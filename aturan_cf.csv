@@ -1,0 +1,11 @@
+kode,premis,kesimpulan,cf_pakar
+R1,angin_bahaya,TIDAK_MELAUT,0.80
+R2,gelombang_bahaya,TIDAK_MELAUT,0.80
+R3,angin_bahaya+gelombang_bahaya,TIDAK_MELAUT,0.95
+R4,angin_waspada,risiko_naik,0.70
+R5,gelombang_waspada,risiko_naik,0.70
+R6,gust_kuat,risiko_naik,0.60
+R7,arus_kuat,risiko_naik,0.40
+R8,ml_rendah,risiko_naik,0.60
+R9,risiko_naik,WASPADA,0.90
+R10,ml_tenang+angin_normal+gelombang_normal,AMAN,0.90

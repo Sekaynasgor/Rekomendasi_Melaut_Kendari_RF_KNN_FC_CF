@@ -1,0 +1,99 @@
+perairan,waktu,suhu_c,kelembapan_pct,kec_angin_knot,wind_gust_knot,tinggi_gelombang_m,kec_arus,arah_angin,arah_arus,kondisi_laut
+Perairan Utara Wawoni,2026-12-09 08:00:00,28.0,80.0,5.0,9.0,0.2,0.401232,NW,S,Tenang
+Perairan Utara Wawoni,2026-12-09 09:00:00,29.0,78.0,5.0,11.0,0.2,0.396088,NW,S,Tenang
+Perairan Utara Wawoni,2026-12-09 11:00:00,29.0,76.0,6.0,13.0,0.2,0.41152,NW,S,Tenang
+Perairan Utara Wawoni,2026-12-09 12:00:00,29.0,77.0,6.0,13.0,0.2,0.406376,NW,S,Tenang
+Perairan Utara Wawoni,2026-12-09 13:00:00,29.0,77.0,4.0,12.0,0.2,0.396088,NE,S,Tenang
+Perairan Utara Wawoni,2026-12-09 14:00:00,29.0,77.0,4.0,11.0,0.2,0.3909439999999999,NE,S,Tenang
+Perairan Utara Wawoni,2026-12-09 15:00:00,29.0,77.0,4.0,10.0,0.2,0.401232,NE,S,Tenang
+Perairan Utara Wawoni,2026-12-09 16:00:00,29.0,77.0,4.0,11.0,0.2,0.4218079999999999,NE,S,Tenang
+Perairan Utara Wawoni,2026-12-09 17:00:00,30.0,77.0,4.0,10.0,0.3,0.432096,NE,SW,Tenang
+Perairan Utara Wawoni,2026-12-09 18:00:00,30.0,77.0,4.0,10.0,0.4,0.4269519999999999,NE,SW,Tenang
+Perairan Utara Wawoni,2026-12-09 19:00:00,30.0,76.0,4.0,9.0,0.4,0.41152,NE,W,Tenang
+Perairan Utara Wawoni,2026-12-09 20:00:00,30.0,76.0,4.0,8.0,0.4,0.41152,NE,W,Tenang
+Perairan Utara Wawoni,2026-12-09 21:00:00,30.0,76.0,4.0,8.0,0.4,0.4269519999999999,NE,W,Tenang
+Perairan Utara Wawoni,2026-12-09 23:00:00,29.0,77.0,5.0,8.0,0.3,0.406376,NE,W,Tenang
+Perairan Utara Wawoni,2026-12-10 00:00:00,29.0,77.0,5.0,10.0,0.3,0.406376,NE,SW,Tenang
+Perairan Utara Wawoni,2026-12-10 01:00:00,29.0,79.0,6.0,13.0,0.3,0.4218079999999999,N,SE,Tenang
+Perairan Utara Wawoni,2026-12-10 02:00:00,29.0,80.0,6.0,12.0,0.3,0.4372399999999999,N,SE,Tenang
+Perairan Utara Wawoni,2026-12-10 03:00:00,28.0,81.0,6.0,13.0,0.3,0.4526719999999999,N,SE,Tenang
+Perairan Utara Wawoni,2026-12-10 04:00:00,28.0,81.0,6.0,13.0,0.3,0.46296,N,SE,Tenang
+Perairan Utara Wawoni,2026-12-10 06:00:00,28.0,80.0,6.0,12.0,0.3,0.4835359999999999,N,SE,Tenang
+Perairan Utara Wawoni,2026-12-10 07:00:00,29.0,78.0,8.0,11.0,0.4,0.473248,N,SE,Tenang
+Perairan Utara Wawoni,2026-12-10 08:00:00,27.0,83.0,8.0,11.0,0.4,0.4526719999999999,N,S,Tenang
+Perairan Utara Wawoni,2026-12-10 11:00:00,29.0,80.0,8.0,12.0,0.5,0.473248,N,S,Tenang
+Perairan Utara Wawoni,2026-12-10 14:00:00,29.0,78.0,6.0,13.0,0.5,0.4526719999999999,NE,S,Tenang
+Perairan Utara Wawoni,2026-12-10 17:00:00,29.0,78.0,6.0,11.0,0.5,0.46296,NE,S,Tenang
+Perairan Utara Wawoni,2026-12-10 20:00:00,28.0,82.0,2.0,10.0,0.6,0.380656,N,S,Rendah
+Perairan Utara Wawoni,2026-12-10 23:00:00,28.0,84.0,2.0,10.0,0.6,0.3858,N,E,Rendah
+Perairan Utara Wawoni,2026-12-11 02:00:00,28.0,83.0,6.0,13.0,1.1,0.478392,NW,E,Rendah
+Perairan Utara Wawoni,2026-12-11 05:00:00,27.0,83.0,6.0,11.0,0.7,0.550408,NW,E,Rendah
+Perairan Utara Wawoni,2026-12-11 08:00:00,28.0,82.0,5.0,10.0,0.8,0.545264,N,SE,Rendah
+Perairan Utara Wawoni,2026-12-11 11:00:00,29.0,79.0,5.0,12.0,0.6,0.555552,N,SE,Rendah
+Perairan Utara Wawoni,2026-12-11 17:00:00,29.0,76.0,5.0,10.0,0.5,0.4886799999999999,N,SE,Tenang
+Perairan Utara Wawoni,2026-12-11 23:00:00,29.0,75.0,3.0,9.0,0.6,0.41152,N,E,Rendah
+Perairan Utara Wawoni,2026-12-12 02:00:00,28.0,81.0,7.0,15.0,0.6,0.504112,N,E,Rendah
+Perairan Utara Wawoni,2026-12-12 05:00:00,28.0,82.0,7.0,13.0,0.5,0.555552,N,E,Tenang
+Selat Wawoni,2026-12-09 08:00:00,28.0,81.0,5.0,11.0,0.2,0.416664,NW,NW,Tenang
+Selat Wawoni,2026-12-09 09:00:00,28.0,80.0,5.0,13.0,0.2,0.3858,NW,NW,Tenang
+Selat Wawoni,2026-12-09 10:00:00,29.0,78.0,5.0,16.0,0.2,0.3858,NW,SW,Tenang
+Selat Wawoni,2026-12-09 11:00:00,29.0,77.0,5.0,15.0,0.2,0.3909439999999999,NW,SW,Tenang
+Selat Wawoni,2026-12-09 12:00:00,29.0,76.0,5.0,13.0,0.2,0.4218079999999999,NW,SW,Tenang
+Selat Wawoni,2026-12-09 13:00:00,29.0,76.0,5.0,13.0,0.2,0.4372399999999999,NE,SW,Tenang
+Selat Wawoni,2026-12-09 14:00:00,29.0,75.0,5.0,11.0,0.2,0.432096,NE,S,Tenang
+Selat Wawoni,2026-12-09 15:00:00,30.0,74.0,5.0,10.0,0.2,0.4218079999999999,NE,S,Tenang
+Selat Wawoni,2026-12-09 16:00:00,31.0,76.0,4.0,11.0,0.3,0.401232,NE,S,Tenang
+Selat Wawoni,2026-12-09 17:00:00,32.0,76.0,4.0,10.0,0.4,0.3652239999999999,NE,S,Tenang
+Selat Wawoni,2026-12-09 18:00:00,31.0,76.0,4.0,9.0,0.4,0.3652239999999999,NE,SW,Tenang
+Selat Wawoni,2026-12-09 20:00:00,29.0,79.0,4.0,7.0,0.4,0.432096,NE,NW,Tenang
+Selat Wawoni,2026-12-09 21:00:00,29.0,80.0,4.0,7.0,0.4,0.478392,NE,NW,Tenang
+Selat Wawoni,2026-12-09 22:00:00,28.0,82.0,3.0,6.0,0.3,0.5092559999999999,NE,NW,Tenang
+Selat Wawoni,2026-12-09 23:00:00,28.0,82.0,3.0,8.0,0.3,0.529832,NE,NW,Tenang
+Selat Wawoni,2026-12-10 01:00:00,28.0,81.0,5.0,11.0,0.3,0.54012,N,NW,Tenang
+Selat Wawoni,2026-12-10 03:00:00,28.0,84.0,5.0,11.0,0.3,0.5246879999999999,N,W,Tenang
+Selat Wawoni,2026-12-10 05:00:00,27.0,85.0,5.0,10.0,0.3,0.4886799999999999,N,SW,Tenang
+Selat Wawoni,2026-12-10 06:00:00,27.0,84.0,5.0,10.0,0.3,0.478392,N,SW,Tenang
+Selat Wawoni,2026-12-10 07:00:00,28.0,81.0,5.0,9.0,0.3,0.457816,N,SW,Tenang
+Selat Wawoni,2026-12-10 11:00:00,29.0,79.0,5.0,14.0,0.4,0.447528,N,S,Tenang
+Selat Wawoni,2026-12-10 14:00:00,29.0,75.0,5.0,13.0,0.5,0.54012,NE,S,Tenang
+Selat Wawoni,2026-12-11 02:00:00,27.0,85.0,5.0,11.0,1.1,0.473248,NW,S,Rendah
+Selat Wawoni,2026-12-11 05:00:00,27.0,85.0,5.0,8.0,0.5,0.447528,NW,NE,Tenang
+Selat Wawoni,2026-12-11 08:00:00,28.0,82.0,4.0,8.0,0.6,0.416664,N,NE,Rendah
+Selat Wawoni,2026-12-11 11:00:00,29.0,77.0,4.0,14.0,0.6,0.4886799999999999,N,S,Rendah
+Selat Wawoni,2026-12-11 17:00:00,29.0,76.0,4.0,9.0,0.5,0.5092559999999999,N,SE,Tenang
+Selat Wawoni,2026-12-11 23:00:00,29.0,78.0,3.0,9.0,0.6,0.4218079999999999,N,W,Rendah
+Selat Wawoni,2026-12-12 02:00:00,27.0,83.0,6.0,9.0,0.6,0.5092559999999999,NW,SE,Rendah
+Selat Wawoni,2026-12-12 08:00:00,27.0,83.0,3.0,11.0,0.7,0.4423839999999999,N,E,Rendah
+Teluk Kendari - Moramo,2026-12-09 08:00:00,28.0,82.0,3.0,9.0,0.2,0.354936,NW,SE,Tenang
+Teluk Kendari - Moramo,2026-12-09 09:00:00,29.0,79.0,3.0,11.0,0.2,0.370368,NW,S,Tenang
+Teluk Kendari - Moramo,2026-12-09 10:00:00,29.0,77.0,6.0,13.0,0.2,0.401232,NE,S,Tenang
+Teluk Kendari - Moramo,2026-12-09 11:00:00,29.0,78.0,6.0,14.0,0.2,0.447528,NE,SW,Tenang
+Teluk Kendari - Moramo,2026-12-09 12:00:00,29.0,80.0,6.0,16.0,0.2,0.4835359999999999,NE,SW,Tenang
+Teluk Kendari - Moramo,2026-12-09 13:00:00,29.0,81.0,7.0,18.0,0.3,0.4989679999999999,NE,SW,Tenang
+Teluk Kendari - Moramo,2026-12-09 14:00:00,29.0,79.0,7.0,18.0,0.3,0.4989679999999999,NE,SW,Tenang
+Teluk Kendari - Moramo,2026-12-09 15:00:00,30.0,79.0,7.0,16.0,0.3,0.4835359999999999,NE,SW,Tenang
+Teluk Kendari - Moramo,2026-12-09 16:00:00,32.0,78.0,4.0,15.0,0.4,0.46296,NE,SW,Tenang
+Teluk Kendari - Moramo,2026-12-09 17:00:00,33.0,77.0,4.0,14.0,0.4,0.432096,NE,SW,Tenang
+Teluk Kendari - Moramo,2026-12-09 18:00:00,32.0,76.0,4.0,12.0,0.4,0.41152,NE,S,Tenang
+Teluk Kendari - Moramo,2026-12-09 20:00:00,29.0,76.0,4.0,6.0,0.4,0.3909439999999999,NE,S,Tenang
+Teluk Kendari - Moramo,2026-12-09 21:00:00,29.0,76.0,4.0,7.0,0.5,0.401232,NE,S,Tenang
+Teluk Kendari - Moramo,2026-12-09 22:00:00,29.0,78.0,4.0,7.0,0.4,0.396088,NE,SW,Tenang
+Teluk Kendari - Moramo,2026-12-10 00:00:00,29.0,78.0,4.0,9.0,0.4,0.401232,NE,SW,Tenang
+Teluk Kendari - Moramo,2026-12-10 02:00:00,28.0,81.0,6.0,11.0,0.3,0.380656,N,SW,Tenang
+Teluk Kendari - Moramo,2026-12-10 03:00:00,28.0,83.0,6.0,9.0,0.3,0.354936,N,W,Tenang
+Teluk Kendari - Moramo,2026-12-10 06:00:00,28.0,81.0,5.0,9.0,0.3,0.3600799999999999,N,SE,Tenang
+Teluk Kendari - Moramo,2026-12-10 07:00:00,28.0,80.0,5.0,9.0,0.3,0.3858,N,SE,Tenang
+Teluk Kendari - Moramo,2026-12-10 11:00:00,28.0,81.0,5.0,13.0,0.4,0.4372399999999999,N,S,Tenang
+Teluk Kendari - Moramo,2026-12-10 17:00:00,29.0,79.0,6.0,9.0,0.5,0.4269519999999999,NE,S,Tenang
+Teluk Kendari - Moramo,2026-12-10 20:00:00,27.0,86.0,2.0,11.0,0.4,0.416664,NW,SE,Tenang
+Teluk Kendari - Moramo,2026-12-10 23:00:00,27.0,86.0,2.0,11.0,0.4,0.370368,NW,SE,Tenang
+Teluk Kendari - Moramo,2026-12-11 02:00:00,27.0,87.0,4.0,10.0,0.9,0.3600799999999999,NW,SW,Rendah
+Teluk Kendari - Moramo,2026-12-11 05:00:00,27.0,85.0,4.0,7.0,0.5,0.3652239999999999,NW,SE,Tenang
+Teluk Kendari - Moramo,2026-12-11 08:00:00,28.0,82.0,4.0,9.0,0.5,0.416664,N,E,Tenang
+Teluk Kendari - Moramo,2026-12-11 14:00:00,28.0,80.0,4.0,16.0,0.6,0.504112,NE,SW,Rendah
+Teluk Kendari - Moramo,2026-12-11 17:00:00,29.0,79.0,4.0,10.0,0.6,0.416664,NE,S,Rendah
+Teluk Kendari - Moramo,2026-12-11 20:00:00,29.0,78.0,3.0,7.0,0.6,0.4218079999999999,NW,SE,Rendah
+Teluk Kendari - Moramo,2026-12-11 23:00:00,28.0,84.0,3.0,11.0,0.6,0.396088,NW,SE,Rendah
+Teluk Kendari - Moramo,2026-12-12 02:00:00,27.0,85.0,4.0,8.0,0.6,0.401232,NW,SW,Rendah
+Teluk Kendari - Moramo,2026-12-12 05:00:00,27.0,85.0,4.0,9.0,0.4,0.401232,NW,S,Tenang
+Teluk Kendari - Moramo,2026-12-12 08:00:00,28.0,82.0,2.0,10.0,0.6,0.4526719999999999,N,SE,Rendah

@@ -1,0 +1,11 @@
+{
+  "angin_bahaya_knot": 15,
+  "angin_waspada_knot": 12,
+  "gelombang_bahaya_m": 1.25,
+  "gelombang_waspada_m": 0.5,
+  "gust_kuat_knot": 20,
+  "arus_kuat": 0.55,
+  "cf_min_tidak_melaut": 0.6,
+  "cf_min_waspada": 0.4,
+  "cf_min_aman": 0.5
+}

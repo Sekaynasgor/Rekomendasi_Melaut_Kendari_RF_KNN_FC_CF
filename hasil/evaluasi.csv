@@ -1,0 +1,7 @@
+skenario,model,f1_cv,akurasi,akurasi_seimbang,f1_macro,parameter
+A,Baseline,0.43996265172735766,0.8,0.5,0.4444444444444444,{}
+A,Random Forest,1.0,1.0,1.0,1.0,"{'max_depth': 2, 'min_samples_leaf': 1, 'n_estimators': 100}"
+A,KNN,0.8924745468349473,0.92,0.875,0.875,"{'knn__n_neighbors': 3, 'knn__weights': 'uniform'}"
+B,Baseline,0.43996265172735766,0.8,0.5,0.4444444444444444,{}
+B,Random Forest,0.6997482402654815,0.56,0.65,0.5331069609507639,"{'max_depth': None, 'min_samples_leaf': 3, 'n_estimators': 100}"
+B,KNN,0.6330531699483313,0.88,0.8500000000000001,0.8251748251748252,"{'knn__n_neighbors': 3, 'knn__weights': 'uniform'}"
